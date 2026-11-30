@@ -16,6 +16,10 @@
 !/docs/**
 !/service/
 !/service/**
+# Git cannot re-include a path whose parent folder is ignored, so un-ignore
+# /skills/ itself, ignore its contents, then allow each shipped skill.
+!/skills/
+/skills/*
 !/skills/remove-ai-marks/
 !/skills/remove-ai-marks/**
 !/skills/clean-user-facing-text/
@@ -35,6 +39,9 @@
 !/Makefile
 !/pytest.ini
 !/README.md
+!/README_PURPOSE.md
+!/install_skill.py
+!/install-skill.sh
 !/requirements-dev.txt
 !/ruff.toml
 !/SECURITY.md
