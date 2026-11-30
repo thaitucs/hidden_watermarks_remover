@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hidden-watermark-remove",
+  "displayName": "HIDDEN_Watermark_Remove",
+  "version": "0.7.0",
+  "description": "Remove multi-vendor AI provenance marks: invisible Unicode (Layer A), statistical text watermarks via rewrite in the user's own writing style (Layer B), and C2PA/EXIF/XMP/container metadata on images, documents, and media. Type remove_watermark to run the whole workflow.",
+  "author": {
+    "name": "HIDDEN_Watermark_Remove"
+  },
+  "license": "MIT",
+  "keywords": [
+    "watermark",
+    "c2pa",
+    "content-credentials",
+    "provenance",
+    "metadata",
+    "unicode",
+    "synthid",
+    "ai-detection"
+  ],
+  "userConfig": {
+    "hook_mode": {
+      "type": "string",
+      "title": "Hook mode",
+      "description": "What the PostToolUse hook does with files the agent writes: 'check' reports provenance marks and leaves the file alone, 'clean' strips them in place.",
+      "default": "check"
+    }
+  }
+}
